@@ -33,7 +33,7 @@ class Settings(BaseSettings):
     ALERT_WEBHOOK_URL: Optional[str] = None
 
     # Frontend
-    FRONTEND_URL: str = "https://crime-trace.vercel.app"
+    FRONTEND_URL: str = "http://localhost:5173"
 
     @property
     def is_dev(self) -> bool:

@@ -4,7 +4,7 @@ import toast from 'react-hot-toast'
 import { getDummyData } from '../utils/dummyData'
 
 const LOCAL = import.meta.env.VITE_API_URL_LOCAL || 'http://localhost:8000'
-const PROD = import.meta.env.VITE_API_URL_PROD || 'https://crimetrace.onrender.com'
+const PROD = import.meta.env.VITE_API_URL_PROD || ''
 const isDev = import.meta.env.VITE_ENV === 'development' || !import.meta.env.VITE_ENV
 
 const localClient = axios.create({ baseURL: LOCAL, timeout: 3000 })
