@@ -22,7 +22,7 @@ If you have not read all three relevant files, you are not authorized to make ch
 
 - Project name: **CrimeTrace AI**
 - GitHub: https://github.com/krishujha21/CrimeTrace.git
-- Frontend: https://crimetrace-phi.vercel.app
+- Frontend: https://crime-trace.vercel.app
 - Backend: https://crimetrace.onrender.com
 - PS ID: 26184 | Theme: Blockchain & Cybersecurity | Org: MHA / I4C
 
@@ -35,7 +35,7 @@ These values are hardcoded across the codebase. Do not change them unless explic
 - Do NOT delete any existing file without explicit instruction
 - Do NOT rename folders or restructure the project layout
 - Do NOT change the API base URLs (local: localhost:8000, prod: crimetrace.onrender.com)
-- Do NOT change the frontend deployment URL (crimetrace-phi.vercel.app)
+- Do NOT change the frontend deployment URL (crime-trace.vercel.app)
 - Do NOT commit or expose `.env` files
 - Do NOT remove the MockBlockchain fallback — it must always exist alongside FabricClient
 - Do NOT remove the API fallback logic (local → prod → dummy data) in the frontend

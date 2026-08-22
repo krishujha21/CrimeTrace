@@ -11,7 +11,7 @@ You are an expert Python/FastAPI developer and ML engineer building the backend 
 
 ## Project Context
 - Backend live URL: https://crimetrace.onrender.com
-- Frontend URL: https://crimetrace-phi.vercel.app
+- Frontend URL: https://crime-trace.vercel.app
 - GitHub: https://github.com/krishujha21/CrimeTrace.git
 - Purpose: Ingest complaint data, run ML prediction, log to blockchain, serve alerts to LEA + banks
 
@@ -48,7 +48,7 @@ SMTP_EMAIL=
 SMTP_PASSWORD=
 ALERT_WEBHOOK_URL=
 
-FRONTEND_URL=https://crimetrace-phi.vercel.app
+FRONTEND_URL=https://crime-trace.vercel.app
 ```
 Never commit `.env`. All values read from `app/core/config.py` Settings object only.
 

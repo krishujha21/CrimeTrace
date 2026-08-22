@@ -10,7 +10,7 @@ You are an expert React developer building the frontend for CrimeTrace AI — a 
 ---
 
 ## Project Context
-- Live URL: https://crimetrace-phi.vercel.app
+- Live URL: https://crime-trace.vercel.app
 - Backend URL (prod): https://crimetrace.onrender.com
 - Backend URL (local): http://localhost:8000
 - GitHub: https://github.com/krishujha21/CrimeTrace.git

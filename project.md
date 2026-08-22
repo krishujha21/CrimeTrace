@@ -10,7 +10,7 @@
 - **Category:** Software
 
 ## Live URLs
-- **Frontend:** https://crimetrace-phi.vercel.app
+- **Frontend:** https://crime-trace.vercel.app
 - **Backend:** https://crimetrace.onrender.com
 - **GitHub:** https://github.com/krishujha21/CrimeTrace.git
 
@@ -140,7 +140,7 @@ FABRIC_ENABLED=false
 SMTP_EMAIL=
 SMTP_PASSWORD=
 ALERT_WEBHOOK_URL=
-FRONTEND_URL=https://crimetrace-phi.vercel.app
+FRONTEND_URL=https://crime-trace.vercel.app
 ```
 
 ## References
